@@ -277,6 +277,14 @@ export const achievements = [
 
 export const certificates = [
   {
+    title: 'Get started developing agents in Microsoft Foundry',
+    issuer: 'Microsoft Applied Skills',
+    date: '5 December 2026',
+    image: '/assets/certificates/microsoft-learn-foundry-agents.jpg',
+    pdf: '/assets/certificates/microsoft-learn-foundry-agents.pdf',
+    verify: 'https://learn.microsoft.com/en-us/users/azmeelnaim-9637/credentials/applied-skill/get-started-developing-agents-in-microsoft-foundry',
+  },
+  {
     title: 'Data Analytics for Machine Learning',
     issuer: 'IBM SkillsBuild',
     date: '22 November 2026',
